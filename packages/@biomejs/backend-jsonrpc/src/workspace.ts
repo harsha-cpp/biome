@@ -8809,7 +8809,12 @@ export type UseDeprecatedReasonOptions = {};
 export type UseEnumInitializersOptions = {};
 export type UseExplicitLengthCheckOptions = {};
 export type UseExponentiationOperatorOptions = {};
-export type UseExportTypeOptions = {};
+export interface UseExportTypeOptions {
+	/**
+	 * The style to apply when exporting types. Default to "auto"
+	 */
+	style?: UseExportTypeStyle;
+}
 export type UseExportsLastOptions = {};
 export interface UseFilenamingConventionOptions {
 	/**
@@ -9179,6 +9184,10 @@ export type UseConsistentArrowReturnStyle = "asNeeded" | "always" | "never";
 export type Accessibility = "noPublic" | "explicit" | "none";
 export type ObjectPropertySyntax = "explicit" | "shorthand";
 export type ConsistentTypeDefinition = "interface" | "type";
+/**
+ * The style to apply when exporting types.
+ */
+export type UseExportTypeStyle = "auto" | "inlineType" | "separatedType";
 export type FilenameCases = FilenameCase[];
 /**
  * The style to apply when importing types.
